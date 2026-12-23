@@ -1,0 +1,13 @@
+# Tested with Python 3.12
+numpy==2.2.6
+pandas==2.2.3
+scipy==1.15.3
+scikit-learn==1.7.2
+joblib==1.6.0
+yfinance==1.2.0
+pymoo==0.6.1.6
+tensorflow-cpu==2.20.0 ; sys_platform == "linux" and platform_machine == "x86_64"
+tensorflow==2.20.0 ; sys_platform != "linux" or platform_machine != "x86_64"
+streamlit==1.52.2
+plotly==6.5.0
+pytest==8.4.2

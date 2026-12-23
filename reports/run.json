@@ -1,0 +1,25 @@
+{
+  "source": "Yahoo Finance",
+  "risk_free": 0.05,
+  "epochs": 5,
+  "generations": 80,
+  "candidates": [
+    "RELIANCE.NS",
+    "TCS.NS",
+    "HDFCBANK.NS",
+    "INFY.NS",
+    "ICICIBANK.NS",
+    "ITC.NS",
+    "LT.NS",
+    "SBIN.NS",
+    "BHARTIARTL.NS",
+    "HINDUNILVR.NS",
+    "AXISBANK.NS",
+    "MARUTI.NS"
+  ],
+  "start": "2021-01-01",
+  "end": "2025-12-31",
+  "train_end": "2023-12-29",
+  "signal": "2025-01-01",
+  "execution": "2025-01-02"
+}
