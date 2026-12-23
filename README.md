@@ -2,7 +2,9 @@
 
 A Python study of two decisions in investing. Which ten stocks should enter a portfolio, and how should the capital be divided between them?
 
-[Run the project](#installation) · [Read the results](#results) · [Work through the notebook](notebooks/walkthrough.ipynb) · [Practise for the viva](INTERVIEW.md)
+**[Open the Streamlit dashboard](https://c1f52b75f93c819198c1a09520735e6c--3000--preview.chatgpt.site/)** · This private preview is available to the Cloud workspace owner.
+
+[Run the app locally](#installation) · [Read the results](#results) · [Work through the notebook](notebooks/walkthrough.ipynb) · [Practise for the viva](INTERVIEW.md)
 
 ![Streamlit overview of the completed NSE experiment](reports/overview.png)
 

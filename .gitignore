@@ -11,8 +11,16 @@ __pycache__/
 .idea/
 .vscode/
 *.log
+
+# Keep downloaded and processed market data local.
 data/raw/*
 data/processed/*
+
+# Explicit exclusions for the three study datasets.
+data/raw/yahoo_prices.csv
+data/processed/prices.csv
+data/processed/returns.csv
+
 models/*
 outputs/*
 !.gitkeep
