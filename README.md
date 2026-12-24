@@ -2,7 +2,9 @@
 
 A Python study of two decisions in investing. Which ten stocks should enter a portfolio, and how should the capital be divided between them?
 
-**[Open the Streamlit dashboard](https://c1f52b75f93c819198c1a09520735e6c--3000--preview.chatgpt.site/)** · This private preview is available to the Cloud workspace owner.
+**[Open the live Streamlit dashboard](https://portfolio-optimisation-hybrid-ml-dl-mwgd7dymywbbv5hufumsr3.streamlit.app/)**
+
+The live demo starts with fictional sample data. To use the NSE stocks, open **Stock Data**, select **Yahoo Finance** and click **Load prices**. Then train the models under **ML Predictions** and run both optimisers under **NSGA-III Optimisation**.
 
 [Run the app locally](#installation) · [Read the results](#results) · [Work through the notebook](notebooks/walkthrough.ipynb) · [Practise for the viva](INTERVIEW.md)
 
